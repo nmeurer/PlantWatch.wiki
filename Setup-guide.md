@@ -2,7 +2,7 @@
 You can't wait to get started, can you?
 Since PlantWatch is at an very early stage of development the documentation may not be 100% accurate.
 
-1. Download [ArduinoIDE](http://arduino.cc/download/) and install it
+1. Download [ArduinoIDE](https://www.arduino.cc/en/Main/Software) and install it
 2. [Add the esp8266 to your development-boards](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
 3. Download the [source-code](https://github.com/nmeurer/PlantWatch/archive/master.zip) and open it in the ArduinoIDE
 4. Adjust the setup.h to your needs and upload the code
