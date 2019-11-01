@@ -1,3 +1,4 @@
+![wiki](https://raw.githubusercontent.com/nmeurer/PlantWatch/master/media/plantwatch_logo_complete_wiki.png)
 # How to setup your PlantWatch
 You can't wait to get started, can you?
 Since PlantWatch is at an very early stage of development the documentation may not be 100% accurate.
