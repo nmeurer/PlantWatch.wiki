@@ -1,7 +1,7 @@
 ![wiki](https://raw.githubusercontent.com/nmeurer/PlantWatch/master/media/plantwatch_logo_complete_wiki.png)
 # How to setup your PlantWatch
 You can't wait to get started, can you?
-Since PlantWatch is at an very early stage of development the documentation may not be 100% accurate.
+Since PlantWatch is at a very early stage of development the documentation may not be 100% accurate.
 
 1. Download [ArduinoIDE](https://www.arduino.cc/en/Main/Software) and install it
 2. [Add the esp8266 to your development-boards](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
