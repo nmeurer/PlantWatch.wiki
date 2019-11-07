@@ -8,10 +8,10 @@ Since PlantWatch is at a very early stage of development the documentation may n
 2. [Add the esp8266 to your development-boards](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
 3. Download the [source code](https://github.com/nmeurer/PlantWatch/archive/master.zip) and open it in the ArduinoIDE
 4. Adjust the setup.h to your needs
-5. Upload the code
+5. Compile and upload the code
 6. That's it! You're done!
 
 ## Hardware
 Connect everything according to this schematic:
 ![schematic](https://raw.githubusercontent.com/nmeurer/PlantWatch/master/media/circuit.png)
-### If you can, use a CAPACITIVE soil moisture sensor since those dont kill your plants with electrolyte!
+### If you can, use a CAPACITIVE soil moisture sensor since those don't kill your plants with electrolyte!
